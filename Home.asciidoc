@@ -4,7 +4,8 @@ Problems I’ve encountered with the UK Grid include, absolute addresses to arch
 
 When loaded, the page log.html did not present image.jpg when identifying the image as being located at: example.com/images/image.jpg. I had to rebuild the page structure by adding a new image folder at: example.com/archive/1998/10/18/, or in the same directory folder as log.html. The same is true of the javascript and css, making life very difficult for me when building private pages within a domain directory.
 
-Problems encountered with Google Groups established with an email address from a w3 grid domain include public member usernames represented with only one email address. Same name, same email address. Originally, I listed each user with a common username and unique email address, but merge and fix created one username and email address for every unique instance of identity I created, replacing the 'private details' of each member with one username and email address to represent each of the unique identifiers as identity on a public level. Misrepresenting a whole group of unique users as only one duplicated 4 times.
-]
+Problems encountered with Google Groups established with an email address from a w3 grid domain include public member usernames represented with only one email address. Same name, same email address. Originally, I listed each user with a common username and unique email address, but merge and fix at Google Contacts created only one username and email address from 4 unique instances of one identity I created to represent each domain. Thereby replacing the 'private details' of each member with one username and email address representing each of the unique identifiers as 'identity' on a public level. And misrepresenting a whole group of unique users as only one duplicated 4 times.
+
+
 Copyright (c) 2020 Paul Hesla Copyright (c) 2015, The Trusteeship IMID [IMID, IMID Inc, IMID Ltd] Copyright (c) 2014, Gamboa
 
