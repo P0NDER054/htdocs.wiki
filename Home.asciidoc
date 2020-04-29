@@ -1,10 +1,16 @@
-Local UK grid definitions in root HTML updated to redefine the reach of the documents to include the Whole World Wide Web, and allow for integration with W3 CSS.
+There seems to be a loophole in identity, like a username that's shared online. 
 
-Problems I’ve encountered with the UK Grid include, absolute addresses to archival data not functioning. For example, pages built within a directory deep within a domain do not respond to top level css, javascript or even image tags. I had to rebuild the entire page structure with new css, javascript and image folders to present the pages within archival directories, such as date based structures occurring as: example.com/archive/1998/10/18/log.html
+Each identity I prepared for my organization privately resolved to only one publicly. 
+ 
+I am ID, I'm ID, or IMID represents a position at any given domain in any various country, like X represents any number or value when I established a possible organizational structure at IMID Ltd. 
 
-When loaded, the page log.html did not present image.jpg when identifying the image as being located at: example.com/images/image.jpg. I had to rebuild the page structure by adding a new image folder at: example.com/archive/1998/10/18/, or in the same directory folder as log.html. The same is true of the javascript and css, making life very difficult for me when building private pages within a domain directory.
+For example: imid@imid....
 
-Problems encountered with Google Groups established with an email address from a w3 grid domain include public member usernames represented with only one email address. Same name, same email address. Originally, I listed each user with a common username and unique email address, but merge and fix at Google Contacts created only one username and email address from 4 unique instances of one identity I created to represent each domain. Thereby replacing the 'private details' of each member with one username and email address representing each of the unique identifiers as 'identity' on a public level. And misrepresenting a whole group of unique users as only one duplicated 4 times.
+I had just finished updating local Grid definitions in HTML for my own domain by redefine the scope of the grid to include the Whole World Wide Web, and to allow for integration with W3 CSS.
+
+Problems I’ve encountered with the local grid definitions included a fairly recent change to absolute addresses which prevented archival data from functioning. For example, pages built deep within a domain directory did not respond to top level css, javascript or even image tags. I had to rebuild the supporting documents, including new css, javascript and image folders to present the pages within archival directories, rather than using direct links to the already established domain based links when referring to css, javascript and images. That has not always been the case, and may be a new feature of Internet Security.  (Date based structures occurring as: example.com/archive/1998/10/18/log.html don't present without new folders for images, css and javascript in the same directory as the html: example.com/archive/1998/10/18/, or in the same directory folder as log.html. 
+
+Problems encountered when using an email address from the new w3 grid domain include public member usernames represented by one email address. Same name, same email address. Originally, I listed each user with a common username and unique email address, but merge and fix (a feature of the hosting service I was using) created only one username and email address from 4 unique instances of the identity I use to represent each domain. The private details of each user with a common username but unique domain were represented as 'identity' on a public level, misrepresenting the whole group of unique users as only one - duplicated 4 times.
 
 
 Copyright (c) 2020 Paul Hesla Copyright (c) 2015, The Trusteeship IMID [IMID, IMID Inc, IMID Ltd] Copyright (c) 2014, Gamboa
