@@ -1,3 +1,3 @@
-Root html grid definitions rewritten to define a World Wide Web Grid, and also to integrate with W3 CSS.
+Root rewritten to redefine local grid definitions as a World Wide Web Grid, so also to function with W3 CSS.
 
 Copyright (c) 2020 Paul Hesla Copyright (c) 2015, The Trusteeship IMID [IMID, IMID Inc, IMID Ltd] Copyright (c) 2014, Gamboa
