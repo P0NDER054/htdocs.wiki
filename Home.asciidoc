@@ -1,12 +1,10 @@
-There seems to be a loophole in identity, like a username that's shared online. 
-
-Each identity I prepared for my organization privately resolved to only one publicly. 
+There seems to be a loophole in identity, like a username that's shared online. Each identity I prepared for my organization privately resolved to only one publicly. 
  
 I am ID, I'm ID, or IMID represents a position at any given domain in any various country, like X represents any number or value when I established a possible organizational structure at IMID Ltd. 
 
-But then, it's not possible for identity to refer to itself with any certainty. The term Eo Ipso describes that problem pretty well.  For example: imid@imid. So, I looked into the study of the meaning of names, and entity recognition systems (a name isn't useful unless it's recognized by another).
+But then, it's not possible for identity to refer to itself with any certainty. The term Eo Ipso describes that problem pretty well.  For example: imid@imid. So, I looked into the study of the meaning of names, and entity recognition systems (a name isn't useful unless it's recognized by another).
 
-When finished updating a local Grid definition in HTML with a term descriptive of a World Wide Web Grid, I returned to address the Organizational Structure and Identities at a Network Admin control panel.
+When I finished updating a local Grid definition in HTML with a term descriptive of a World Wide Web Grid, I returned to address the Organizational Structure and Identities at a Network Admin control panel.
 
 I've created two groups by the same name, one in this country, and another overseas. A list of users developed to describe the organizational members at the Stateside version reduced every position to one common username and email address (with a function called merge and fix) from 4 unique instances of the identity (imid) I used to represent each position at each domain. The private details of each user (with the common username imid, but unique domain names, eg. imid@imid.countrycode, imid@imid.countrycode2) were represented as 'identity' admin@imid.homecountrycode on a public level.
 
@@ -14,11 +12,37 @@ I've also worked to eliminate the exploitation of the conventional use of robot.
 
 The problem is, that the same name can't exist in the same place at the same time to call for itself. There must be - at a minimum a server that names, and a server that is named to be legitimate, compromising the security of both by duplicating the number of gateways - at a minimum (fourfold is more likely). 
 
-Nevertheless, it seems that my Network Admin control panel has been able to do so by use of (or abuse of) National Boundaries by placing two identical names for the same service at the same domain and at the same time. Because that is the only change in scope my new site has established, and the email address that established the offshore version of my Group name belongs to that domain, the confusion about how many groups I have suggests to me that this may be a problem created by the use of National Boundaries. There are clearly two groups from my point of view, but the Network Admin control panel says that there is: "about one group for all groups".
+Nevertheless, it seems that my Network Admin control panel has been able to do so by use of (or abuse of) National Boundaries by placing two identical names for the same service at the same domain and at the same time. 
 
-While I haven't continued to try to name this anomaly the name IMID is now being used by an identity recognition system and Chemists, who refer to IMID as a class of immune mediated inflammatory disorders. 
+Because that is the only change in scope my new site has established, and the email address that established the offshore version of my Group name belongs to that domain, the confusion about how many groups I have suggests to me that this may be a problem created by the use of National Boundaries. There are clearly two groups from my point of view, but the Network Admin control panel claims that it’s really: "about one group for all groups".
 
-Apparently, identity seems to be an inflammatory problem for hosts in general. It behoves us to learn to tolerate ourselves. If our publications are inflammatory, we're not likely to escape the annoyance by trying to refer to others as the cause of the problem, though it seems to me some try. At least one network admin panel has come to the conclusion that in order to heal, it must begin by addressing all groups as one to determine how inflammatory mental constructs have formed.
+While I haven't continued to try to name this anomaly the name IMID is now being used by an identity recognition system and Chemists, who refer to IMID as a class of immune mediated inflammatory disorders. 
 
-Copyright (c) 2020 Paul Hesla Copyright (c) 2015, The Trusteeship IMID [IMID, IMID Inc, IMID Ltd] Copyright (c) 2014, Gamboa
+Apparently, identity seems to be an inflammatory problem for hosts in general. It behoves us to learn to tolerate ourselves. If our publications are inflammatory, we're not likely to escape the annoyance by trying to refer to others as the cause of the problem, though it seems to me some try. 
 
+At least one network admin panel has come to the conclusion that in order to heal, it must begin by addressing all groups as one to determine how inflammatory mental constructs have formed.
+
+Content Related Concerns:
+
+We're learning to use haptics to improve our ability to communicate clearly about things that annoy us, but the mediation is accomplished by a machine that has no knowledge of how language developed, so we're not all likely to be able to make this transition easily. 
+
+Chief among the complaints is the use of, or distribution of information that's harmful to the reputations of others. What most people overlook about this fact is that the machine is not responsible. It's simply following the instructions of a human being that does not represent itself at all, so if a disparaging report is made public, attacking the medium - whether it be 'the cloud', a database, or your local, does no good. The crime occurred as a result of human behavior, and it needs to be addressed by identifying and correcting the individual. 
+
+When a person identifies themselves as a 'plaintiff', or the person making the complaint, the defendant is required to identify him or herself in order to prosecute the crime by allowing for a defense. In some cases, the use of labels, or the disruption of the media used to make the claim has destroyed the opportunity to make a claim. 
+
+Sometimes, that may be due to a failure to keep the medium secure, in which case the prosecution may continue, but if it can be shown that the interference was caused by the prosecution, or that it was unremitting, and unrealistic for the plaintiff to be able to make the complaint at all either because they've been restrained beyond reasonable measures or denied the opportunity to provide the evidence needed to support the claim, then the plaintiff ought to have the right to defend him or herself without these obstructions. 
+
+While some may claim it's unfair for a webmaster to be able to make his complaint online, the fact that he's been denied a living wage ought to be enough justification for him to make use of his skills to make his case. It's a well known fact that if a hairdresser is denied an income, he may choose to use his scissors to secure meat from the butcher, or baked goods from the baker. This is true of all of us, without a medium for tender, we fall back upon our own skills to get our needs met without it. 
+
+The key to this vulnerability is identifying. Whether it be volunteered, requested or demanded, our Constitutional Right to Confrontation is being denied. When circumstances are life threatening - even if the crimes are confessed, our right to report is defied by confrontation at work, when freely assembling, when getting our needs met (such as groceries), even in our homes. 
+
+We're required to do so in order to get health care and insurance to pay for it. It's the first question the receptionist asks when making an appointment. This may be a feature of our particular Nation or County and State, but it is relevant in the United States under Constitutional Law. 
+
+A fork from Kivisaari et al. 2018: "The brain reconstructs bits of information into rich meaningful representations" by Marijn van Vliet marijn.vanvliet@aalto.fi Sasa Kivisaari sasa.kivisaari@aalto.fi is stating this condition because we are adapting to disruptions intended obstruct us who are impossible to identify. And, that the consequence of random disruptions to my htdocs repository would not only affect me, but potentially all operators in this environment. 
+
+It may not be their intention to do so, but their commit of gitignore may be a response to evidence of the fact that it has happened to me. The result of this response seems to me to have contributed to the development of what appears to be an instance of singularity. 
+
+While I don't appreciate it happening to me, and I have learned to cope with it, I don't believe others will do so either quickly, or well. I lost my business, and income as a result of the initial hacks to my database driven sites, and if htdocs lose their reliability, we'll be forced to return to paper and pen. 
+ 
+
+Copyright (c) 2016-2020: The Trusteeship IMID, Trustee Paul Hesla, Copyright (c) 2012-2016: IMID Limited, IMID Limited LLC, Copyright (c) 2001-2012 Interactive Multimedia Information Dissemination Incorporated, All Rights Reserved.
