@@ -18,31 +18,6 @@ Because that is the only change in scope my new site has established, and the em
 
 While I haven't continued to try to name this anomaly the name IMID is now being used by an identity recognition system and Chemists, who refer to IMID as a class of immune mediated inflammatory disorders. 
 
-Apparently, identity seems to be an inflammatory problem for hosts in general. It behoves us to learn to tolerate ourselves. If our publications are inflammatory, we're not likely to escape the annoyance by trying to refer to others as the cause of the problem, though it seems to me some try. 
+Apparently, identity seems to be an inflammatory problem for hosts in general. It behooves us to learn to tolerate ourselves. If our publications are inflammatory, we're not likely to escape the annoyance by trying to refer to others as the cause of the problem, though it seems to me some try. 
 
-At least one network admin panel has come to the conclusion that in order to heal, it must begin by addressing all groups as one to determine how inflammatory mental constructs have formed.
-
-Content Related Concerns:
-
-We're learning to use haptics to improve our ability to communicate clearly about things that annoy us, but the mediation is accomplished by a machine that has no knowledge of how language developed, so we're not all likely to be able to make this transition easily. 
-
-Chief among the complaints is the use of, or distribution of information that's harmful to the reputations of others. What most people overlook about this fact is that the machine is not responsible. It's simply following the instructions of a human being that does not represent itself at all, so if a disparaging report is made public, attacking the medium - whether it be 'the cloud', a database, or your local, does no good. The crime occurred as a result of human behavior, and it needs to be addressed by identifying and correcting the individual. 
-
-When a person identifies themselves as a 'plaintiff', or the person making the complaint, the defendant is required to identify him or herself in order to prosecute the crime by allowing for a defense. In some cases, the use of labels, or the disruption of the media used to make the claim has destroyed the opportunity to make a claim. 
-
-Sometimes, that may be due to a failure to keep the medium secure, in which case the prosecution may continue, but if it can be shown that the interference was caused by the prosecution, or that it was unremitting, and unrealistic for the plaintiff to be able to make the complaint at all either because they've been restrained beyond reasonable measures or denied the opportunity to provide the evidence needed to support the claim, then the plaintiff ought to have the right to defend him or herself without these obstructions. 
-
-While some may claim it's unfair for a webmaster to be able to make his complaint online, the fact that he's been denied a living wage ought to be enough justification for him to make use of his skills to make his case. It's a well known fact that if a hairdresser is denied an income, he may choose to use his scissors to secure meat from the butcher, or baked goods from the baker. This is true of all of us, without a medium for tender, we fall back upon our own skills to get our needs met without it. 
-
-The key to this vulnerability is identifying. Whether it be volunteered, requested or demanded, our Constitutional Right to Confrontation is being denied. When circumstances are life threatening - even if the crimes are confessed, our right to report is defied by confrontation at work, when freely assembling, when getting our needs met (such as groceries), even in our homes. 
-
-We're required to do so in order to get health care and insurance to pay for it. It's the first question the receptionist asks when making an appointment. This may be a feature of our particular Nation or County and State, but it is relevant in the United States under Constitutional Law. 
-
-A fork from Kivisaari et al. 2018: "The brain reconstructs bits of information into rich meaningful representations" by Marijn van Vliet marijn.vanvliet@aalto.fi Sasa Kivisaari sasa.kivisaari@aalto.fi is stating this condition because we are adapting to disruptions intended obstruct us who are impossible to identify. And, that the consequence of random disruptions to my htdocs repository would not only affect me, but potentially all operators in this environment. 
-
-It may not be their intention to do so, but their commit of gitignore may be a response to evidence of the fact that it has happened to me. The result of this response seems to me to have contributed to the development of what appears to be an instance of singularity. 
-
-While I don't appreciate it happening to me, and I have learned to cope with it, I don't believe others will do so either quickly, or well. I lost my business, and income as a result of the initial hacks to my database driven sites, and if htdocs lose their reliability, we'll be forced to return to paper and pen. 
- 
-
-Copyright (c) 2016-2020: The Trusteeship IMID, Trustee Paul Hesla, Copyright (c) 2012-2016: IMID Limited, IMID Limited LLC, Copyright (c) 2001-2012 Interactive Multimedia Information Dissemination Incorporated, All Rights Reserved.
+At least one network admin panel has come to the conclusion that in order to heal, it must begin by addressing all groups as one to determine how inflammatory mental constructs have formed. 
